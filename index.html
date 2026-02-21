@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Neon Car Smash</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- 勝利画面 -->
+  <div id="result-screen" class="hidden">
+    <img id="winner-image" src="/winner_transparent.png?v=2" alt="Winner!">
+    <h1 id="winner-text">Player 1 WINS!</h1>
+    <button id="restart-btn">もう一度プレイ</button>
+  </div>
+
+  <!-- プレイ画面 -->
+  <div id="game-container">
+    <div id="player1" class="player-zone player1-theme">
+      <div class="header">
+        <div class="player-name">PLAYER 1</div>
+        <div class="progress-bar-container">
+          <div id="p1-progress" class="progress-bar"></div>
+        </div>
+        <div class="tap-count"><span id="p1-taps">0</span> / 60</div>
+      </div>
+      <div class="car-container" id="p1-cake">
+        <div class="cake-visual-wrapper" id="p1-wrapper">
+          <div class="cake-slice slice1"></div>
+          <div class="cake-slice slice2"></div>
+          <div class="cake-slice slice3"></div>
+          <div class="cake-slice slice4"></div>
+          <div class="cake-slice slice5"></div>
+          <div class="cake-slice slice6"></div>
+        </div>
+        <div class="damage-overlay" id="p1-damage"></div>
+      </div>
+      <div class="instruction" id="p1-instruction">TAP TO EAT!</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div id="player2" class="player-zone player2-theme">
+      <div class="header">
+        <div class="player-name">PLAYER 2</div>
+        <div class="progress-bar-container">
+          <div id="p2-progress" class="progress-bar"></div>
+        </div>
+        <div class="tap-count"><span id="p2-taps">0</span> / 60</div>
+      </div>
+      <div class="car-container" id="p2-cake">
+        <div class="cake-visual-wrapper" id="p2-wrapper">
+          <div class="cake-slice slice1"></div>
+          <div class="cake-slice slice2"></div>
+          <div class="cake-slice slice3"></div>
+          <div class="cake-slice slice4"></div>
+          <div class="cake-slice slice5"></div>
+          <div class="cake-slice slice6"></div>
+        </div>
+        <div class="damage-overlay" id="p2-damage"></div>
+      </div>
+      <div class="instruction" id="p2-instruction">TAP TO EAT!</div>
+    </div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
